@@ -1,0 +1,15 @@
+[submodule "externals/acts"]
+	path = externals/acts
+	url = git@github.com:acts-project/acts.git
+[submodule "packages/k4ActsTracking"]
+	path = packages/k4ActsTracking
+	url = git@github.com:MuonColliderSoft/k4ActsTracking.git
+[submodule "packages/k4TrackPerf"]
+	path = packages/k4TrackPerf
+	url = git@github.com:MuonColliderSoft/k4TrackPerf.git
+[submodule "packages/MarlinTrkProcessors"]
+	path = packages/MarlinTrkProcessors
+	url = git@github.com:MuonColliderSoft/MarlinTrkProcessors.git
+[submodule "packages/Overlay"]
+	path = packages/Overlay
+	url = git@github.com:MuonColliderSoft/Overlay.git
